@@ -1,0 +1,45 @@
+# Jupyter Notebook checkpoints
+.ipynb_checkpoints/
+*/.ipynb_checkpoints/
+
+# Python
+__pycache__/
+*.py[cod]
+*.pyo
+*.pyd
+*.egg
+*.egg-info/
+dist/
+build/
+.eggs/
+*.whl
+
+# Virtual environments
+.venv/
+venv/
+env/
+ENV/
+
+# IDE / editor
+.vscode/
+.idea/
+*.swp
+*.swo
+.DS_Store
+Thumbs.db
+
+# Jupyter runtime
+.jupyter/
+*.nbconvert/
+nbconvert/
+
+# Data files (large)
+*.h5
+*.hdf5
+*.pkl
+*.pickle
+*.parquet
+
+# Logs
+*.log
+logs/
